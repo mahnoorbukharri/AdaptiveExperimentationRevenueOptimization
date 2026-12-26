@@ -1,0 +1,91 @@
+scenario,method,n_per_arm,rate
+Null,Fixed horizon,2000,0.0
+Null,Fixed horizon,4000,0.0
+Null,Fixed horizon,6000,0.0
+Null,Fixed horizon,8000,0.0
+Null,Fixed horizon,10000,0.0
+Null,Fixed horizon,12000,0.0
+Null,Fixed horizon,14000,0.0
+Null,Fixed horizon,16000,0.0
+Null,Fixed horizon,18000,0.0
+Null,Fixed horizon,20000,0.0528
+Null,Naive peeking,2000,0.05
+Null,Naive peeking,4000,0.0815
+Null,Naive peeking,6000,0.1051
+Null,Naive peeking,8000,0.1233
+Null,Naive peeking,10000,0.1396
+Null,Naive peeking,12000,0.1535
+Null,Naive peeking,14000,0.165
+Null,Naive peeking,16000,0.1745
+Null,Naive peeking,18000,0.1823
+Null,Naive peeking,20000,0.1914
+Null,Bonferroni group sequential,2000,0.0048
+Null,Bonferroni group sequential,4000,0.0075
+Null,Bonferroni group sequential,6000,0.0096
+Null,Bonferroni group sequential,8000,0.012
+Null,Bonferroni group sequential,10000,0.0141
+Null,Bonferroni group sequential,12000,0.0169
+Null,Bonferroni group sequential,14000,0.0189
+Null,Bonferroni group sequential,16000,0.0204
+Null,Bonferroni group sequential,18000,0.0224
+Null,Bonferroni group sequential,20000,0.0234
+25% relative lift,Fixed horizon,2000,0.0
+25% relative lift,Fixed horizon,4000,0.0
+25% relative lift,Fixed horizon,6000,0.0
+25% relative lift,Fixed horizon,8000,0.0
+25% relative lift,Fixed horizon,10000,0.0
+25% relative lift,Fixed horizon,12000,0.0
+25% relative lift,Fixed horizon,14000,0.0
+25% relative lift,Fixed horizon,16000,0.0
+25% relative lift,Fixed horizon,18000,0.0
+25% relative lift,Fixed horizon,20000,0.4331
+25% relative lift,Naive peeking,2000,0.0904
+25% relative lift,Naive peeking,4000,0.1641
+25% relative lift,Naive peeking,6000,0.2365
+25% relative lift,Naive peeking,8000,0.3007
+25% relative lift,Naive peeking,10000,0.3599
+25% relative lift,Naive peeking,12000,0.4107
+25% relative lift,Naive peeking,14000,0.4579
+25% relative lift,Naive peeking,16000,0.5019
+25% relative lift,Naive peeking,18000,0.5398
+25% relative lift,Naive peeking,20000,0.5769
+25% relative lift,Bonferroni group sequential,2000,0.0101
+25% relative lift,Bonferroni group sequential,4000,0.0249
+25% relative lift,Bonferroni group sequential,6000,0.0463
+25% relative lift,Bonferroni group sequential,8000,0.0684
+25% relative lift,Bonferroni group sequential,10000,0.0913
+25% relative lift,Bonferroni group sequential,12000,0.1176
+25% relative lift,Bonferroni group sequential,14000,0.1448
+25% relative lift,Bonferroni group sequential,16000,0.1715
+25% relative lift,Bonferroni group sequential,18000,0.2004
+25% relative lift,Bonferroni group sequential,20000,0.2307
+50% relative lift,Fixed horizon,2000,0.0
+50% relative lift,Fixed horizon,4000,0.0
+50% relative lift,Fixed horizon,6000,0.0
+50% relative lift,Fixed horizon,8000,0.0
+50% relative lift,Fixed horizon,10000,0.0
+50% relative lift,Fixed horizon,12000,0.0
+50% relative lift,Fixed horizon,14000,0.0
+50% relative lift,Fixed horizon,16000,0.0
+50% relative lift,Fixed horizon,18000,0.0
+50% relative lift,Fixed horizon,20000,0.9283
+50% relative lift,Naive peeking,2000,0.1931
+50% relative lift,Naive peeking,4000,0.3856
+50% relative lift,Naive peeking,6000,0.5304
+50% relative lift,Naive peeking,8000,0.6557
+50% relative lift,Naive peeking,10000,0.7473
+50% relative lift,Naive peeking,12000,0.8172
+50% relative lift,Naive peeking,14000,0.8671
+50% relative lift,Naive peeking,16000,0.9036
+50% relative lift,Naive peeking,18000,0.9318
+50% relative lift,Naive peeking,20000,0.9551
+50% relative lift,Bonferroni group sequential,2000,0.0379
+50% relative lift,Bonferroni group sequential,4000,0.111
+50% relative lift,Bonferroni group sequential,6000,0.2082
+50% relative lift,Bonferroni group sequential,8000,0.3078
+50% relative lift,Bonferroni group sequential,10000,0.4027
+50% relative lift,Bonferroni group sequential,12000,0.4938
+50% relative lift,Bonferroni group sequential,14000,0.5798
+50% relative lift,Bonferroni group sequential,16000,0.6593
+50% relative lift,Bonferroni group sequential,18000,0.7236
+50% relative lift,Bonferroni group sequential,20000,0.7783

@@ -1,0 +1,601 @@
+scenario,policy,customers,arm,allocation
+Stationary,Uniform A/B/n,1000,No E-Mail,0.333123
+Stationary,Uniform A/B/n,1000,Mens E-Mail,0.333415
+Stationary,Uniform A/B/n,1000,Womens E-Mail,0.333462
+Stationary,Bayesian ETC,1000,No E-Mail,0.333524
+Stationary,Bayesian ETC,1000,Mens E-Mail,0.333257
+Stationary,Bayesian ETC,1000,Womens E-Mail,0.333219
+Stationary,Epsilon-greedy,1000,No E-Mail,0.406017
+Stationary,Epsilon-greedy,1000,Mens E-Mail,0.32144
+Stationary,Epsilon-greedy,1000,Womens E-Mail,0.272543
+Stationary,UCB,1000,No E-Mail,0.253253
+Stationary,UCB,1000,Mens E-Mail,0.406923
+Stationary,UCB,1000,Womens E-Mail,0.339824
+Stationary,Thompson sampling,1000,No E-Mail,0.226628
+Stationary,Thompson sampling,1000,Mens E-Mail,0.436807
+Stationary,Thompson sampling,1000,Womens E-Mail,0.336565
+Stationary,Uniform A/B/n,2000,No E-Mail,0.3327745
+Stationary,Uniform A/B/n,2000,Mens E-Mail,0.333582
+Stationary,Uniform A/B/n,2000,Womens E-Mail,0.33364350000000004
+Stationary,Bayesian ETC,2000,No E-Mail,0.333241
+Stationary,Bayesian ETC,2000,Mens E-Mail,0.3332535
+Stationary,Bayesian ETC,2000,Womens E-Mail,0.3335055
+Stationary,Epsilon-greedy,2000,No E-Mail,0.359057
+Stationary,Epsilon-greedy,2000,Mens E-Mail,0.3573845
+Stationary,Epsilon-greedy,2000,Womens E-Mail,0.2835585
+Stationary,UCB,2000,No E-Mail,0.2051265
+Stationary,UCB,2000,Mens E-Mail,0.4556615
+Stationary,UCB,2000,Womens E-Mail,0.339212
+Stationary,Thompson sampling,2000,No E-Mail,0.1935615
+Stationary,Thompson sampling,2000,Mens E-Mail,0.473793
+Stationary,Thompson sampling,2000,Womens E-Mail,0.33264550000000004
+Stationary,Uniform A/B/n,3000,No E-Mail,0.3329856666666667
+Stationary,Uniform A/B/n,3000,Mens E-Mail,0.33342
+Stationary,Uniform A/B/n,3000,Womens E-Mail,0.3335943333333333
+Stationary,Bayesian ETC,3000,No E-Mail,0.33300966666666665
+Stationary,Bayesian ETC,3000,Mens E-Mail,0.33355966666666664
+Stationary,Bayesian ETC,3000,Womens E-Mail,0.33343066666666665
+Stationary,Epsilon-greedy,3000,No E-Mail,0.3255136666666667
+Stationary,Epsilon-greedy,3000,Mens E-Mail,0.38428233333333334
+Stationary,Epsilon-greedy,3000,Womens E-Mail,0.29020399999999996
+Stationary,UCB,3000,No E-Mail,0.18415099999999998
+Stationary,UCB,3000,Mens E-Mail,0.4785743333333333
+Stationary,UCB,3000,Womens E-Mail,0.33727466666666667
+Stationary,Thompson sampling,3000,No E-Mail,0.17357899999999998
+Stationary,Thompson sampling,3000,Mens E-Mail,0.497996
+Stationary,Thompson sampling,3000,Womens E-Mail,0.32842499999999997
+Stationary,Uniform A/B/n,4000,No E-Mail,0.33315100000000003
+Stationary,Uniform A/B/n,4000,Mens E-Mail,0.33338175000000003
+Stationary,Uniform A/B/n,4000,Womens E-Mail,0.33346725
+Stationary,Bayesian ETC,4000,No E-Mail,0.333187
+Stationary,Bayesian ETC,4000,Mens E-Mail,0.33333875
+Stationary,Bayesian ETC,4000,Womens E-Mail,0.33347424999999997
+Stationary,Epsilon-greedy,4000,No E-Mail,0.29634750000000004
+Stationary,Epsilon-greedy,4000,Mens E-Mail,0.40753375
+Stationary,Epsilon-greedy,4000,Womens E-Mail,0.29611875
+Stationary,UCB,4000,No E-Mail,0.16951325
+Stationary,UCB,4000,Mens E-Mail,0.49870575
+Stationary,UCB,4000,Womens E-Mail,0.331781
+Stationary,Thompson sampling,4000,No E-Mail,0.15893225
+Stationary,Thompson sampling,4000,Mens E-Mail,0.5166744999999999
+Stationary,Thompson sampling,4000,Womens E-Mail,0.32439325
+Stationary,Uniform A/B/n,5000,No E-Mail,0.333233
+Stationary,Uniform A/B/n,5000,Mens E-Mail,0.3334084
+Stationary,Uniform A/B/n,5000,Womens E-Mail,0.3333586
+Stationary,Bayesian ETC,5000,No E-Mail,0.3333024
+Stationary,Bayesian ETC,5000,Mens E-Mail,0.3333434
+Stationary,Bayesian ETC,5000,Womens E-Mail,0.3333542
+Stationary,Epsilon-greedy,5000,No E-Mail,0.2723282
+Stationary,Epsilon-greedy,5000,Mens E-Mail,0.42673599999999995
+Stationary,Epsilon-greedy,5000,Womens E-Mail,0.30093580000000003
+Stationary,UCB,5000,No E-Mail,0.1555306
+Stationary,UCB,5000,Mens E-Mail,0.5140646
+Stationary,UCB,5000,Womens E-Mail,0.3304048
+Stationary,Thompson sampling,5000,No E-Mail,0.1472544
+Stationary,Thompson sampling,5000,Mens E-Mail,0.5316154000000001
+Stationary,Thompson sampling,5000,Womens E-Mail,0.32113020000000003
+Stationary,Uniform A/B/n,6000,No E-Mail,0.333122
+Stationary,Uniform A/B/n,6000,Mens E-Mail,0.333482
+Stationary,Uniform A/B/n,6000,Womens E-Mail,0.33339599999999997
+Stationary,Bayesian ETC,6000,No E-Mail,0.2820853333333333
+Stationary,Bayesian ETC,6000,Mens E-Mail,0.39645283333333337
+Stationary,Bayesian ETC,6000,Womens E-Mail,0.32146183333333334
+Stationary,Epsilon-greedy,6000,No E-Mail,0.2532233333333333
+Stationary,Epsilon-greedy,6000,Mens E-Mail,0.442763
+Stationary,Epsilon-greedy,6000,Womens E-Mail,0.3040136666666667
+Stationary,UCB,6000,No E-Mail,0.14290883333333332
+Stationary,UCB,6000,Mens E-Mail,0.5272205
+Stationary,UCB,6000,Womens E-Mail,0.32987066666666665
+Stationary,Thompson sampling,6000,No E-Mail,0.13728100000000001
+Stationary,Thompson sampling,6000,Mens E-Mail,0.5450718333333333
+Stationary,Thompson sampling,6000,Womens E-Mail,0.31764716666666665
+Stationary,Uniform A/B/n,7000,No E-Mail,0.3330807142857143
+Stationary,Uniform A/B/n,7000,Mens E-Mail,0.33343028571428573
+Stationary,Uniform A/B/n,7000,Womens E-Mail,0.333489
+Stationary,Bayesian ETC,7000,No E-Mail,0.24550171428571427
+Stationary,Bayesian ETC,7000,Mens E-Mail,0.441531
+Stationary,Bayesian ETC,7000,Womens E-Mail,0.3129672857142857
+Stationary,Epsilon-greedy,7000,No E-Mail,0.2367047142857143
+Stationary,Epsilon-greedy,7000,Mens E-Mail,0.45686457142857145
+Stationary,Epsilon-greedy,7000,Womens E-Mail,0.3064307142857143
+Stationary,UCB,7000,No E-Mail,0.13253614285714285
+Stationary,UCB,7000,Mens E-Mail,0.5386032857142857
+Stationary,UCB,7000,Womens E-Mail,0.3288605714285714
+Stationary,Thompson sampling,7000,No E-Mail,0.12919314285714287
+Stationary,Thompson sampling,7000,Mens E-Mail,0.5569414285714286
+Stationary,Thompson sampling,7000,Womens E-Mail,0.3138654285714286
+Stationary,Uniform A/B/n,8000,No E-Mail,0.333089875
+Stationary,Uniform A/B/n,8000,Mens E-Mail,0.333482125
+Stationary,Uniform A/B/n,8000,Womens E-Mail,0.333428
+Stationary,Bayesian ETC,8000,No E-Mail,0.21806399999999998
+Stationary,Bayesian ETC,8000,Mens E-Mail,0.475339625
+Stationary,Bayesian ETC,8000,Womens E-Mail,0.30659637500000003
+Stationary,Epsilon-greedy,8000,No E-Mail,0.221986
+Stationary,Epsilon-greedy,8000,Mens E-Mail,0.4697115
+Stationary,Epsilon-greedy,8000,Womens E-Mail,0.30830250000000003
+Stationary,UCB,8000,No E-Mail,0.125269125
+Stationary,UCB,8000,Mens E-Mail,0.548677875
+Stationary,UCB,8000,Womens E-Mail,0.326053
+Stationary,Thompson sampling,8000,No E-Mail,0.12222262499999999
+Stationary,Thompson sampling,8000,Mens E-Mail,0.567551875
+Stationary,Thompson sampling,8000,Womens E-Mail,0.3102255
+Stationary,Uniform A/B/n,9000,No E-Mail,0.3330875555555556
+Stationary,Uniform A/B/n,9000,Mens E-Mail,0.3334864444444445
+Stationary,Uniform A/B/n,9000,Womens E-Mail,0.333426
+Stationary,Bayesian ETC,9000,No E-Mail,0.19672355555555554
+Stationary,Bayesian ETC,9000,Mens E-Mail,0.5016352222222222
+Stationary,Bayesian ETC,9000,Womens E-Mail,0.3016412222222222
+Stationary,Epsilon-greedy,9000,No E-Mail,0.20943055555555556
+Stationary,Epsilon-greedy,9000,Mens E-Mail,0.4811695555555555
+Stationary,Epsilon-greedy,9000,Womens E-Mail,0.3093998888888889
+Stationary,UCB,9000,No E-Mail,0.12020588888888889
+Stationary,UCB,9000,Mens E-Mail,0.5570025555555556
+Stationary,UCB,9000,Womens E-Mail,0.32279155555555555
+Stationary,Thompson sampling,9000,No E-Mail,0.11605411111111112
+Stationary,Thompson sampling,9000,Mens E-Mail,0.5780185555555556
+Stationary,Thompson sampling,9000,Womens E-Mail,0.30592733333333333
+Stationary,Uniform A/B/n,10000,No E-Mail,0.33305419999999997
+Stationary,Uniform A/B/n,10000,Mens E-Mail,0.3334456
+Stationary,Uniform A/B/n,10000,Womens E-Mail,0.33350019999999997
+Stationary,Bayesian ETC,10000,No E-Mail,0.17965119999999998
+Stationary,Bayesian ETC,10000,Mens E-Mail,0.5226717
+Stationary,Bayesian ETC,10000,Womens E-Mail,0.29767710000000003
+Stationary,Epsilon-greedy,10000,No E-Mail,0.1987066
+Stationary,Epsilon-greedy,10000,Mens E-Mail,0.4924831
+Stationary,Epsilon-greedy,10000,Womens E-Mail,0.3088103
+Stationary,UCB,10000,No E-Mail,0.1158353
+Stationary,UCB,10000,Mens E-Mail,0.5637223
+Stationary,UCB,10000,Womens E-Mail,0.3204424
+Stationary,Thompson sampling,10000,No E-Mail,0.1106716
+Stationary,Thompson sampling,10000,Mens E-Mail,0.5876529
+Stationary,Thompson sampling,10000,Womens E-Mail,0.3016755
+Stationary,Uniform A/B/n,11000,No E-Mail,0.33306790909090905
+Stationary,Uniform A/B/n,11000,Mens E-Mail,0.33342836363636363
+Stationary,Uniform A/B/n,11000,Womens E-Mail,0.3335037272727273
+Stationary,Bayesian ETC,11000,No E-Mail,0.16568290909090908
+Stationary,Bayesian ETC,11000,Mens E-Mail,0.5398833636363636
+Stationary,Bayesian ETC,11000,Womens E-Mail,0.29443372727272726
+Stationary,Epsilon-greedy,11000,No E-Mail,0.1890589090909091
+Stationary,Epsilon-greedy,11000,Mens E-Mail,0.502360090909091
+Stationary,Epsilon-greedy,11000,Womens E-Mail,0.308581
+Stationary,UCB,11000,No E-Mail,0.11079572727272727
+Stationary,UCB,11000,Mens E-Mail,0.5698384545454546
+Stationary,UCB,11000,Womens E-Mail,0.3193658181818182
+Stationary,Thompson sampling,11000,No E-Mail,0.10592109090909091
+Stationary,Thompson sampling,11000,Mens E-Mail,0.5965628181818181
+Stationary,Thompson sampling,11000,Womens E-Mail,0.2975160909090909
+Stationary,Uniform A/B/n,12000,No E-Mail,0.3331078333333333
+Stationary,Uniform A/B/n,12000,Mens E-Mail,0.333413
+Stationary,Uniform A/B/n,12000,Womens E-Mail,0.33347916666666666
+Stationary,Bayesian ETC,12000,No E-Mail,0.15404266666666666
+Stationary,Bayesian ETC,12000,Mens E-Mail,0.5542264166666666
+Stationary,Bayesian ETC,12000,Womens E-Mail,0.2917309166666667
+Stationary,Epsilon-greedy,12000,No E-Mail,0.18067733333333336
+Stationary,Epsilon-greedy,12000,Mens E-Mail,0.5117170833333333
+Stationary,Epsilon-greedy,12000,Womens E-Mail,0.3076055833333333
+Stationary,UCB,12000,No E-Mail,0.10677108333333332
+Stationary,UCB,12000,Mens E-Mail,0.5752519166666666
+Stationary,UCB,12000,Womens E-Mail,0.317977
+Stationary,Thompson sampling,12000,No E-Mail,0.10141433333333333
+Stationary,Thompson sampling,12000,Mens E-Mail,0.6050343333333333
+Stationary,Thompson sampling,12000,Womens E-Mail,0.29355133333333333
+Stationary,Uniform A/B/n,13000,No E-Mail,0.3331266923076923
+Stationary,Uniform A/B/n,13000,Mens E-Mail,0.33335446153846154
+Stationary,Uniform A/B/n,13000,Womens E-Mail,0.33351884615384614
+Stationary,Bayesian ETC,13000,No E-Mail,0.14419323076923077
+Stationary,Bayesian ETC,13000,Mens E-Mail,0.5663628461538461
+Stationary,Bayesian ETC,13000,Womens E-Mail,0.28944392307692307
+Stationary,Epsilon-greedy,13000,No E-Mail,0.1731416923076923
+Stationary,Epsilon-greedy,13000,Mens E-Mail,0.5206630769230769
+Stationary,Epsilon-greedy,13000,Womens E-Mail,0.3061952307692308
+Stationary,UCB,13000,No E-Mail,0.10325792307692308
+Stationary,UCB,13000,Mens E-Mail,0.5816786923076923
+Stationary,UCB,13000,Womens E-Mail,0.31506338461538463
+Stationary,Thompson sampling,13000,No E-Mail,0.09754238461538461
+Stationary,Thompson sampling,13000,Mens E-Mail,0.6131182307692308
+Stationary,Thompson sampling,13000,Womens E-Mail,0.2893393846153846
+Stationary,Uniform A/B/n,14000,No E-Mail,0.33312764285714286
+Stationary,Uniform A/B/n,14000,Mens E-Mail,0.33337885714285714
+Stationary,Uniform A/B/n,14000,Womens E-Mail,0.3334935
+Stationary,Bayesian ETC,14000,No E-Mail,0.13575085714285715
+Stationary,Bayesian ETC,14000,Mens E-Mail,0.5767654999999999
+Stationary,Bayesian ETC,14000,Womens E-Mail,0.2874836428571429
+Stationary,Epsilon-greedy,14000,No E-Mail,0.16619364285714283
+Stationary,Epsilon-greedy,14000,Mens E-Mail,0.5290355714285714
+Stationary,Epsilon-greedy,14000,Womens E-Mail,0.30477078571428573
+Stationary,UCB,14000,No E-Mail,0.09979664285714286
+Stationary,UCB,14000,Mens E-Mail,0.5873445
+Stationary,UCB,14000,Womens E-Mail,0.31285885714285716
+Stationary,Thompson sampling,14000,No E-Mail,0.094087
+Stationary,Thompson sampling,14000,Mens E-Mail,0.6209062142857142
+Stationary,Thompson sampling,14000,Womens E-Mail,0.2850067857142857
+Stationary,Uniform A/B/n,15000,No E-Mail,0.33319360000000003
+Stationary,Uniform A/B/n,15000,Mens E-Mail,0.3333811333333333
+Stationary,Uniform A/B/n,15000,Womens E-Mail,0.33342526666666666
+Stationary,Bayesian ETC,15000,No E-Mail,0.12843413333333334
+Stationary,Bayesian ETC,15000,Mens E-Mail,0.5857811333333334
+Stationary,Bayesian ETC,15000,Womens E-Mail,0.2857847333333333
+Stationary,Epsilon-greedy,15000,No E-Mail,0.15965666666666667
+Stationary,Epsilon-greedy,15000,Mens E-Mail,0.5374209333333334
+Stationary,Epsilon-greedy,15000,Womens E-Mail,0.30292240000000004
+Stationary,UCB,15000,No E-Mail,0.09618353333333333
+Stationary,UCB,15000,Mens E-Mail,0.5924348666666667
+Stationary,UCB,15000,Womens E-Mail,0.31138160000000004
+Stationary,Thompson sampling,15000,No E-Mail,0.09082766666666667
+Stationary,Thompson sampling,15000,Mens E-Mail,0.6280256666666667
+Stationary,Thompson sampling,15000,Womens E-Mail,0.28114666666666666
+Stationary,Uniform A/B/n,16000,No E-Mail,0.3331660625
+Stationary,Uniform A/B/n,16000,Mens E-Mail,0.33338650000000003
+Stationary,Uniform A/B/n,16000,Womens E-Mail,0.3334474375
+Stationary,Bayesian ETC,16000,No E-Mail,0.122032
+Stationary,Bayesian ETC,16000,Mens E-Mail,0.5936698125000001
+Stationary,Bayesian ETC,16000,Womens E-Mail,0.28429818749999997
+Stationary,Epsilon-greedy,16000,No E-Mail,0.15381493750000003
+Stationary,Epsilon-greedy,16000,Mens E-Mail,0.5449965
+Stationary,Epsilon-greedy,16000,Womens E-Mail,0.3011885625
+Stationary,UCB,16000,No E-Mail,0.0927533125
+Stationary,UCB,16000,Mens E-Mail,0.5976076875
+Stationary,UCB,16000,Womens E-Mail,0.309639
+Stationary,Thompson sampling,16000,No E-Mail,0.0877998125
+Stationary,Thompson sampling,16000,Mens E-Mail,0.6345164375000001
+Stationary,Thompson sampling,16000,Womens E-Mail,0.27768374999999995
+Stationary,Uniform A/B/n,17000,No E-Mail,0.33318641176470587
+Stationary,Uniform A/B/n,17000,Mens E-Mail,0.3333508823529412
+Stationary,Uniform A/B/n,17000,Womens E-Mail,0.33346270588235294
+Stationary,Bayesian ETC,17000,No E-Mail,0.11638305882352941
+Stationary,Bayesian ETC,17000,Mens E-Mail,0.6006304117647059
+Stationary,Bayesian ETC,17000,Womens E-Mail,0.28298652941176466
+Stationary,Epsilon-greedy,17000,No E-Mail,0.1483089411764706
+Stationary,Epsilon-greedy,17000,Mens E-Mail,0.5523999411764706
+Stationary,Epsilon-greedy,17000,Womens E-Mail,0.2992911176470588
+Stationary,UCB,17000,No E-Mail,0.08973252941176471
+Stationary,UCB,17000,Mens E-Mail,0.6020778235294117
+Stationary,UCB,17000,Womens E-Mail,0.3081896470588235
+Stationary,Thompson sampling,17000,No E-Mail,0.08504729411764707
+Stationary,Thompson sampling,17000,Mens E-Mail,0.6406926470588236
+Stationary,Thompson sampling,17000,Womens E-Mail,0.27426005882352944
+Stationary,Uniform A/B/n,18000,No E-Mail,0.3331938888888889
+Stationary,Uniform A/B/n,18000,Mens E-Mail,0.3333557777777778
+Stationary,Uniform A/B/n,18000,Womens E-Mail,0.3334503333333333
+Stationary,Bayesian ETC,18000,No E-Mail,0.11136177777777777
+Stationary,Bayesian ETC,18000,Mens E-Mail,0.6068176111111111
+Stationary,Bayesian ETC,18000,Womens E-Mail,0.2818206111111111
+Stationary,Epsilon-greedy,18000,No E-Mail,0.1430752777777778
+Stationary,Epsilon-greedy,18000,Mens E-Mail,0.5592669444444445
+Stationary,Epsilon-greedy,18000,Womens E-Mail,0.2976577777777778
+Stationary,UCB,18000,No E-Mail,0.0866973888888889
+Stationary,UCB,18000,Mens E-Mail,0.6067735000000001
+Stationary,UCB,18000,Womens E-Mail,0.30652911111111114
+Stationary,Thompson sampling,18000,No E-Mail,0.08243433333333333
+Stationary,Thompson sampling,18000,Mens E-Mail,0.6466626666666666
+Stationary,Thompson sampling,18000,Womens E-Mail,0.270903
+Stationary,Uniform A/B/n,19000,No E-Mail,0.33316794736842104
+Stationary,Uniform A/B/n,19000,Mens E-Mail,0.3333234210526316
+Stationary,Uniform A/B/n,19000,Womens E-Mail,0.33350863157894733
+Stationary,Bayesian ETC,19000,No E-Mail,0.10686905263157895
+Stationary,Bayesian ETC,19000,Mens E-Mail,0.6123535263157895
+Stationary,Bayesian ETC,19000,Womens E-Mail,0.28077742105263154
+Stationary,Epsilon-greedy,19000,No E-Mail,0.13817463157894738
+Stationary,Epsilon-greedy,19000,Mens E-Mail,0.565742
+Stationary,Epsilon-greedy,19000,Womens E-Mail,0.2960833684210526
+Stationary,UCB,19000,No E-Mail,0.083787
+Stationary,UCB,19000,Mens E-Mail,0.6117643684210526
+Stationary,UCB,19000,Womens E-Mail,0.30444863157894736
+Stationary,Thompson sampling,19000,No E-Mail,0.07997547368421053
+Stationary,Thompson sampling,19000,Mens E-Mail,0.6524068421052631
+Stationary,Thompson sampling,19000,Womens E-Mail,0.2676176842105263
+Stationary,Uniform A/B/n,20000,No E-Mail,0.33319725
+Stationary,Uniform A/B/n,20000,Mens E-Mail,0.3333214
+Stationary,Uniform A/B/n,20000,Womens E-Mail,0.33348135
+Stationary,Bayesian ETC,20000,No E-Mail,0.1028256
+Stationary,Bayesian ETC,20000,Mens E-Mail,0.61733585
+Stationary,Bayesian ETC,20000,Womens E-Mail,0.27983854999999996
+Stationary,Epsilon-greedy,20000,No E-Mail,0.13357315
+Stationary,Epsilon-greedy,20000,Mens E-Mail,0.5720323500000001
+Stationary,Epsilon-greedy,20000,Womens E-Mail,0.2943945
+Stationary,UCB,20000,No E-Mail,0.08115765
+Stationary,UCB,20000,Mens E-Mail,0.61624615
+Stationary,UCB,20000,Womens E-Mail,0.3025962
+Stationary,Thompson sampling,20000,No E-Mail,0.0776402
+Stationary,Thompson sampling,20000,Mens E-Mail,0.65799605
+Stationary,Thompson sampling,20000,Womens E-Mail,0.26436375
+Near-tie,Uniform A/B/n,1000,No E-Mail,0.33306
+Near-tie,Uniform A/B/n,1000,Mens E-Mail,0.33224000000000004
+Near-tie,Uniform A/B/n,1000,Womens E-Mail,0.3347
+Near-tie,Bayesian ETC,1000,No E-Mail,0.333708
+Near-tie,Bayesian ETC,1000,Mens E-Mail,0.332644
+Near-tie,Bayesian ETC,1000,Womens E-Mail,0.333648
+Near-tie,Epsilon-greedy,1000,No E-Mail,0.478512
+Near-tie,Epsilon-greedy,1000,Mens E-Mail,0.265404
+Near-tie,Epsilon-greedy,1000,Womens E-Mail,0.256084
+Near-tie,UCB,1000,No E-Mail,0.336012
+Near-tie,UCB,1000,Mens E-Mail,0.342252
+Near-tie,UCB,1000,Womens E-Mail,0.32173599999999997
+Near-tie,Thompson sampling,1000,No E-Mail,0.305988
+Near-tie,Thompson sampling,1000,Mens E-Mail,0.36622000000000005
+Near-tie,Thompson sampling,1000,Womens E-Mail,0.327792
+Near-tie,Uniform A/B/n,2000,No E-Mail,0.332892
+Near-tie,Uniform A/B/n,2000,Mens E-Mail,0.332982
+Near-tie,Uniform A/B/n,2000,Womens E-Mail,0.334126
+Near-tie,Bayesian ETC,2000,No E-Mail,0.33417
+Near-tie,Bayesian ETC,2000,Mens E-Mail,0.332398
+Near-tie,Bayesian ETC,2000,Womens E-Mail,0.333432
+Near-tie,Epsilon-greedy,2000,No E-Mail,0.45731
+Near-tie,Epsilon-greedy,2000,Mens E-Mail,0.28161
+Near-tie,Epsilon-greedy,2000,Womens E-Mail,0.26108
+Near-tie,UCB,2000,No E-Mail,0.331206
+Near-tie,UCB,2000,Mens E-Mail,0.343326
+Near-tie,UCB,2000,Womens E-Mail,0.32546800000000004
+Near-tie,Thompson sampling,2000,No E-Mail,0.294572
+Near-tie,Thompson sampling,2000,Mens E-Mail,0.38073599999999996
+Near-tie,Thompson sampling,2000,Womens E-Mail,0.324692
+Near-tie,Uniform A/B/n,3000,No E-Mail,0.33283866666666667
+Near-tie,Uniform A/B/n,3000,Mens E-Mail,0.332864
+Near-tie,Uniform A/B/n,3000,Womens E-Mail,0.33429733333333334
+Near-tie,Bayesian ETC,3000,No E-Mail,0.32364533333333334
+Near-tie,Bayesian ETC,3000,Mens E-Mail,0.3437213333333333
+Near-tie,Bayesian ETC,3000,Womens E-Mail,0.33263333333333334
+Near-tie,Epsilon-greedy,3000,No E-Mail,0.43980400000000003
+Near-tie,Epsilon-greedy,3000,Mens E-Mail,0.28502533333333335
+Near-tie,Epsilon-greedy,3000,Womens E-Mail,0.2751706666666667
+Near-tie,UCB,3000,No E-Mail,0.33013733333333334
+Near-tie,UCB,3000,Mens E-Mail,0.34515066666666666
+Near-tie,UCB,3000,Womens E-Mail,0.324712
+Near-tie,Thompson sampling,3000,No E-Mail,0.285628
+Near-tie,Thompson sampling,3000,Mens E-Mail,0.3865693333333334
+Near-tie,Thompson sampling,3000,Womens E-Mail,0.3278026666666667
+Near-tie,Uniform A/B/n,4000,No E-Mail,0.333079
+Near-tie,Uniform A/B/n,4000,Mens E-Mail,0.33281700000000003
+Near-tie,Uniform A/B/n,4000,Womens E-Mail,0.334104
+Near-tie,Bayesian ETC,4000,No E-Mail,0.31073399999999995
+Near-tie,Bayesian ETC,4000,Mens E-Mail,0.35779099999999997
+Near-tie,Bayesian ETC,4000,Womens E-Mail,0.331475
+Near-tie,Epsilon-greedy,4000,No E-Mail,0.425027
+Near-tie,Epsilon-greedy,4000,Mens E-Mail,0.293213
+Near-tie,Epsilon-greedy,4000,Womens E-Mail,0.28176
+Near-tie,UCB,4000,No E-Mail,0.324903
+Near-tie,UCB,4000,Mens E-Mail,0.350763
+Near-tie,UCB,4000,Womens E-Mail,0.324334
+Near-tie,Thompson sampling,4000,No E-Mail,0.27761
+Near-tie,Thompson sampling,4000,Mens E-Mail,0.39154700000000003
+Near-tie,Thompson sampling,4000,Womens E-Mail,0.330843
+Near-tie,Uniform A/B/n,5000,No E-Mail,0.33318159999999997
+Near-tie,Uniform A/B/n,5000,Mens E-Mail,0.3331424
+Near-tie,Uniform A/B/n,5000,Womens E-Mail,0.33367600000000003
+Near-tie,Bayesian ETC,5000,No E-Mail,0.3029872
+Near-tie,Bayesian ETC,5000,Mens E-Mail,0.3662328
+Near-tie,Bayesian ETC,5000,Womens E-Mail,0.33078
+Near-tie,Epsilon-greedy,5000,No E-Mail,0.41764880000000004
+Near-tie,Epsilon-greedy,5000,Mens E-Mail,0.2984136
+Near-tie,Epsilon-greedy,5000,Womens E-Mail,0.2839376
+Near-tie,UCB,5000,No E-Mail,0.3172824
+Near-tie,UCB,5000,Mens E-Mail,0.3556504
+Near-tie,UCB,5000,Womens E-Mail,0.3270672
+Near-tie,Thompson sampling,5000,No E-Mail,0.2720496
+Near-tie,Thompson sampling,5000,Mens E-Mail,0.3975016
+Near-tie,Thompson sampling,5000,Womens E-Mail,0.3304488
+Near-tie,Uniform A/B/n,6000,No E-Mail,0.33323800000000003
+Near-tie,Uniform A/B/n,6000,Mens E-Mail,0.33304666666666666
+Near-tie,Uniform A/B/n,6000,Womens E-Mail,0.3337153333333333
+Near-tie,Bayesian ETC,6000,No E-Mail,0.2978226666666667
+Near-tie,Bayesian ETC,6000,Mens E-Mail,0.37186066666666673
+Near-tie,Bayesian ETC,6000,Womens E-Mail,0.3303166666666667
+Near-tie,Epsilon-greedy,6000,No E-Mail,0.4103486666666667
+Near-tie,Epsilon-greedy,6000,Mens E-Mail,0.305106
+Near-tie,Epsilon-greedy,6000,Womens E-Mail,0.2845453333333333
+Near-tie,UCB,6000,No E-Mail,0.3098686666666667
+Near-tie,UCB,6000,Mens E-Mail,0.36224200000000006
+Near-tie,UCB,6000,Womens E-Mail,0.3278893333333333
+Near-tie,Thompson sampling,6000,No E-Mail,0.267876
+Near-tie,Thompson sampling,6000,Mens E-Mail,0.4005693333333334
+Near-tie,Thompson sampling,6000,Womens E-Mail,0.33155466666666666
+Near-tie,Uniform A/B/n,7000,No E-Mail,0.33339542857142856
+Near-tie,Uniform A/B/n,7000,Mens E-Mail,0.33315942857142855
+Near-tie,Uniform A/B/n,7000,Womens E-Mail,0.33344514285714283
+Near-tie,Bayesian ETC,7000,No E-Mail,0.29413371428571433
+Near-tie,Bayesian ETC,7000,Mens E-Mail,0.37588057142857145
+Near-tie,Bayesian ETC,7000,Womens E-Mail,0.32998571428571427
+Near-tie,Epsilon-greedy,7000,No E-Mail,0.4017045714285714
+Near-tie,Epsilon-greedy,7000,Mens E-Mail,0.31321771428571427
+Near-tie,Epsilon-greedy,7000,Womens E-Mail,0.2850777142857143
+Near-tie,UCB,7000,No E-Mail,0.3002874285714286
+Near-tie,UCB,7000,Mens E-Mail,0.370036
+Near-tie,UCB,7000,Womens E-Mail,0.32967657142857143
+Near-tie,Thompson sampling,7000,No E-Mail,0.26482742857142855
+Near-tie,Thompson sampling,7000,Mens E-Mail,0.4038085714285714
+Near-tie,Thompson sampling,7000,Womens E-Mail,0.331364
+Near-tie,Uniform A/B/n,8000,No E-Mail,0.33348849999999997
+Near-tie,Uniform A/B/n,8000,Mens E-Mail,0.3331055
+Near-tie,Uniform A/B/n,8000,Womens E-Mail,0.333406
+Near-tie,Bayesian ETC,8000,No E-Mail,0.29136700000000004
+Near-tie,Bayesian ETC,8000,Mens E-Mail,0.37889550000000005
+Near-tie,Bayesian ETC,8000,Womens E-Mail,0.3297375
+Near-tie,Epsilon-greedy,8000,No E-Mail,0.3959305
+Near-tie,Epsilon-greedy,8000,Mens E-Mail,0.3172525
+Near-tie,Epsilon-greedy,8000,Womens E-Mail,0.286817
+Near-tie,UCB,8000,No E-Mail,0.2950015
+Near-tie,UCB,8000,Mens E-Mail,0.3743315
+Near-tie,UCB,8000,Womens E-Mail,0.330667
+Near-tie,Thompson sampling,8000,No E-Mail,0.2627405
+Near-tie,Thompson sampling,8000,Mens E-Mail,0.4069625
+Near-tie,Thompson sampling,8000,Womens E-Mail,0.330297
+Near-tie,Uniform A/B/n,9000,No E-Mail,0.3334631111111111
+Near-tie,Uniform A/B/n,9000,Mens E-Mail,0.33305155555555555
+Near-tie,Uniform A/B/n,9000,Womens E-Mail,0.3334853333333333
+Near-tie,Bayesian ETC,9000,No E-Mail,0.28921511111111115
+Near-tie,Bayesian ETC,9000,Mens E-Mail,0.3812404444444445
+Near-tie,Bayesian ETC,9000,Womens E-Mail,0.3295444444444445
+Near-tie,Epsilon-greedy,9000,No E-Mail,0.39139555555555555
+Near-tie,Epsilon-greedy,9000,Mens E-Mail,0.3207817777777778
+Near-tie,Epsilon-greedy,9000,Womens E-Mail,0.28782266666666667
+Near-tie,UCB,9000,No E-Mail,0.2903568888888889
+Near-tie,UCB,9000,Mens E-Mail,0.3786946666666667
+Near-tie,UCB,9000,Womens E-Mail,0.33094844444444443
+Near-tie,Thompson sampling,9000,No E-Mail,0.2608177777777778
+Near-tie,Thompson sampling,9000,Mens E-Mail,0.4097408888888889
+Near-tie,Thompson sampling,9000,Womens E-Mail,0.32944133333333336
+Near-tie,Uniform A/B/n,10000,No E-Mail,0.333466
+Near-tie,Uniform A/B/n,10000,Mens E-Mail,0.33305999999999997
+Near-tie,Uniform A/B/n,10000,Womens E-Mail,0.333474
+Near-tie,Bayesian ETC,10000,No E-Mail,0.2874936
+Near-tie,Bayesian ETC,10000,Mens E-Mail,0.3831164
+Near-tie,Bayesian ETC,10000,Womens E-Mail,0.32939
+Near-tie,Epsilon-greedy,10000,No E-Mail,0.3864852
+Near-tie,Epsilon-greedy,10000,Mens E-Mail,0.3238384
+Near-tie,Epsilon-greedy,10000,Womens E-Mail,0.2896764
+Near-tie,UCB,10000,No E-Mail,0.2865212
+Near-tie,UCB,10000,Mens E-Mail,0.3833852
+Near-tie,UCB,10000,Womens E-Mail,0.33009360000000004
+Near-tie,Thompson sampling,10000,No E-Mail,0.2586368
+Near-tie,Thompson sampling,10000,Mens E-Mail,0.41273000000000004
+Near-tie,Thompson sampling,10000,Womens E-Mail,0.3286332
+Shift,Uniform A/B/n,1000,No E-Mail,0.33444799999999997
+Shift,Uniform A/B/n,1000,Mens E-Mail,0.332668
+Shift,Uniform A/B/n,1000,Womens E-Mail,0.332884
+Shift,Bayesian ETC,1000,No E-Mail,0.33355599999999996
+Shift,Bayesian ETC,1000,Mens E-Mail,0.332104
+Shift,Bayesian ETC,1000,Womens E-Mail,0.33433999999999997
+Shift,Epsilon-greedy,1000,No E-Mail,0.414084
+Shift,Epsilon-greedy,1000,Mens E-Mail,0.351988
+Shift,Epsilon-greedy,1000,Womens E-Mail,0.233928
+Shift,UCB,1000,No E-Mail,0.25742000000000004
+Shift,UCB,1000,Mens E-Mail,0.403592
+Shift,UCB,1000,Womens E-Mail,0.338988
+Shift,Thompson sampling,1000,No E-Mail,0.237024
+Shift,Thompson sampling,1000,Mens E-Mail,0.45611599999999997
+Shift,Thompson sampling,1000,Womens E-Mail,0.30686
+Shift,Uniform A/B/n,2000,No E-Mail,0.333884
+Shift,Uniform A/B/n,2000,Mens E-Mail,0.333524
+Shift,Uniform A/B/n,2000,Womens E-Mail,0.332592
+Shift,Bayesian ETC,2000,No E-Mail,0.33327999999999997
+Shift,Bayesian ETC,2000,Mens E-Mail,0.33294999999999997
+Shift,Bayesian ETC,2000,Womens E-Mail,0.33376999999999996
+Shift,Epsilon-greedy,2000,No E-Mail,0.350742
+Shift,Epsilon-greedy,2000,Mens E-Mail,0.404508
+Shift,Epsilon-greedy,2000,Womens E-Mail,0.24475
+Shift,UCB,2000,No E-Mail,0.20811000000000002
+Shift,UCB,2000,Mens E-Mail,0.43919600000000003
+Shift,UCB,2000,Womens E-Mail,0.352694
+Shift,Thompson sampling,2000,No E-Mail,0.195826
+Shift,Thompson sampling,2000,Mens E-Mail,0.493824
+Shift,Thompson sampling,2000,Womens E-Mail,0.31035
+Shift,Uniform A/B/n,3000,No E-Mail,0.33432666666666666
+Shift,Uniform A/B/n,3000,Mens E-Mail,0.33290800000000004
+Shift,Uniform A/B/n,3000,Womens E-Mail,0.33276533333333336
+Shift,Bayesian ETC,3000,No E-Mail,0.2906586666666667
+Shift,Bayesian ETC,3000,Mens E-Mail,0.381372
+Shift,Bayesian ETC,3000,Womens E-Mail,0.32796933333333333
+Shift,Epsilon-greedy,3000,No E-Mail,0.3073093333333333
+Shift,Epsilon-greedy,3000,Mens E-Mail,0.4401973333333334
+Shift,Epsilon-greedy,3000,Womens E-Mail,0.25249333333333335
+Shift,UCB,3000,No E-Mail,0.17794000000000001
+Shift,UCB,3000,Mens E-Mail,0.46839733333333333
+Shift,UCB,3000,Womens E-Mail,0.3536626666666667
+Shift,Thompson sampling,3000,No E-Mail,0.17404133333333335
+Shift,Thompson sampling,3000,Mens E-Mail,0.5138066666666667
+Shift,Thompson sampling,3000,Womens E-Mail,0.312152
+Shift,Uniform A/B/n,4000,No E-Mail,0.334036
+Shift,Uniform A/B/n,4000,Mens E-Mail,0.332947
+Shift,Uniform A/B/n,4000,Womens E-Mail,0.333017
+Shift,Bayesian ETC,4000,No E-Mail,0.236994
+Shift,Bayesian ETC,4000,Mens E-Mail,0.442029
+Shift,Bayesian ETC,4000,Womens E-Mail,0.32097699999999996
+Shift,Epsilon-greedy,4000,No E-Mail,0.271567
+Shift,Epsilon-greedy,4000,Mens E-Mail,0.470412
+Shift,Epsilon-greedy,4000,Womens E-Mail,0.258021
+Shift,UCB,4000,No E-Mail,0.16225499999999998
+Shift,UCB,4000,Mens E-Mail,0.477798
+Shift,UCB,4000,Womens E-Mail,0.359947
+Shift,Thompson sampling,4000,No E-Mail,0.159018
+Shift,Thompson sampling,4000,Mens E-Mail,0.528143
+Shift,Thompson sampling,4000,Womens E-Mail,0.312839
+Shift,Uniform A/B/n,5000,No E-Mail,0.33405039999999997
+Shift,Uniform A/B/n,5000,Mens E-Mail,0.3331616
+Shift,Uniform A/B/n,5000,Womens E-Mail,0.33278800000000003
+Shift,Bayesian ETC,5000,No E-Mail,0.2047952
+Shift,Bayesian ETC,5000,Mens E-Mail,0.4784232
+Shift,Bayesian ETC,5000,Womens E-Mail,0.3167816
+Shift,Epsilon-greedy,5000,No E-Mail,0.24488159999999998
+Shift,Epsilon-greedy,5000,Mens E-Mail,0.4957776
+Shift,Epsilon-greedy,5000,Womens E-Mail,0.2593408
+Shift,UCB,5000,No E-Mail,0.15196400000000002
+Shift,UCB,5000,Mens E-Mail,0.4907984
+Shift,UCB,5000,Womens E-Mail,0.35723760000000004
+Shift,Thompson sampling,5000,No E-Mail,0.1461952
+Shift,Thompson sampling,5000,Mens E-Mail,0.5387488
+Shift,Thompson sampling,5000,Womens E-Mail,0.315056
+Shift,Uniform A/B/n,6000,No E-Mail,0.3340126666666667
+Shift,Uniform A/B/n,6000,Mens E-Mail,0.33318
+Shift,Uniform A/B/n,6000,Womens E-Mail,0.33280733333333334
+Shift,Bayesian ETC,6000,No E-Mail,0.18332933333333334
+Shift,Bayesian ETC,6000,Mens E-Mail,0.502686
+Shift,Bayesian ETC,6000,Womens E-Mail,0.31398466666666663
+Shift,Epsilon-greedy,6000,No E-Mail,0.224688
+Shift,Epsilon-greedy,6000,Mens E-Mail,0.5120513333333333
+Shift,Epsilon-greedy,6000,Womens E-Mail,0.2632606666666667
+Shift,UCB,6000,No E-Mail,0.13803666666666667
+Shift,UCB,6000,Mens E-Mail,0.501932
+Shift,UCB,6000,Womens E-Mail,0.36003133333333337
+Shift,Thompson sampling,6000,No E-Mail,0.13543733333333333
+Shift,Thompson sampling,6000,Mens E-Mail,0.5465113333333333
+Shift,Thompson sampling,6000,Womens E-Mail,0.31805133333333335
+Shift,Uniform A/B/n,7000,No E-Mail,0.3340571428571429
+Shift,Uniform A/B/n,7000,Mens E-Mail,0.3330142857142857
+Shift,Uniform A/B/n,7000,Womens E-Mail,0.3329285714285714
+Shift,Bayesian ETC,7000,No E-Mail,0.16799657142857144
+Shift,Bayesian ETC,7000,Mens E-Mail,0.5200165714285714
+Shift,Bayesian ETC,7000,Womens E-Mail,0.3119868571428571
+Shift,Epsilon-greedy,7000,No E-Mail,0.20940571428571428
+Shift,Epsilon-greedy,7000,Mens E-Mail,0.5228965714285714
+Shift,Epsilon-greedy,7000,Womens E-Mail,0.26769771428571426
+Shift,UCB,7000,No E-Mail,0.12723142857142858
+Shift,UCB,7000,Mens E-Mail,0.5047988571428571
+Shift,UCB,7000,Womens E-Mail,0.3679697142857143
+Shift,Thompson sampling,7000,No E-Mail,0.12703371428571428
+Shift,Thompson sampling,7000,Mens E-Mail,0.5509691428571428
+Shift,Thompson sampling,7000,Womens E-Mail,0.32199714285714287
+Shift,Uniform A/B/n,8000,No E-Mail,0.3341385
+Shift,Uniform A/B/n,8000,Mens E-Mail,0.33287849999999997
+Shift,Uniform A/B/n,8000,Womens E-Mail,0.33298300000000003
+Shift,Bayesian ETC,8000,No E-Mail,0.15649700000000002
+Shift,Bayesian ETC,8000,Mens E-Mail,0.5330145
+Shift,Bayesian ETC,8000,Womens E-Mail,0.3104885
+Shift,Epsilon-greedy,8000,No E-Mail,0.1975015
+Shift,Epsilon-greedy,8000,Mens E-Mail,0.5303669999999999
+Shift,Epsilon-greedy,8000,Womens E-Mail,0.2721315
+Shift,UCB,8000,No E-Mail,0.1210775
+Shift,UCB,8000,Mens E-Mail,0.504599
+Shift,UCB,8000,Womens E-Mail,0.37432350000000003
+Shift,Thompson sampling,8000,No E-Mail,0.12012300000000001
+Shift,Thompson sampling,8000,Mens E-Mail,0.5528305
+Shift,Thompson sampling,8000,Womens E-Mail,0.32704649999999996
+Shift,Uniform A/B/n,9000,No E-Mail,0.3340746666666667
+Shift,Uniform A/B/n,9000,Mens E-Mail,0.332916
+Shift,Uniform A/B/n,9000,Womens E-Mail,0.3330093333333333
+Shift,Bayesian ETC,9000,No E-Mail,0.1475528888888889
+Shift,Bayesian ETC,9000,Mens E-Mail,0.543124
+Shift,Bayesian ETC,9000,Womens E-Mail,0.3093231111111111
+Shift,Epsilon-greedy,9000,No E-Mail,0.18663911111111112
+Shift,Epsilon-greedy,9000,Mens E-Mail,0.5346217777777778
+Shift,Epsilon-greedy,9000,Womens E-Mail,0.2787391111111111
+Shift,UCB,9000,No E-Mail,0.11713555555555556
+Shift,UCB,9000,Mens E-Mail,0.4978657777777778
+Shift,UCB,9000,Womens E-Mail,0.38499866666666666
+Shift,Thompson sampling,9000,No E-Mail,0.11412177777777778
+Shift,Thompson sampling,9000,Mens E-Mail,0.5519133333333334
+Shift,Thompson sampling,9000,Womens E-Mail,0.3339648888888889
+Shift,Uniform A/B/n,10000,No E-Mail,0.3340324
+Shift,Uniform A/B/n,10000,Mens E-Mail,0.3327672
+Shift,Uniform A/B/n,10000,Womens E-Mail,0.3332004
+Shift,Bayesian ETC,10000,No E-Mail,0.1403976
+Shift,Bayesian ETC,10000,Mens E-Mail,0.5512116
+Shift,Bayesian ETC,10000,Womens E-Mail,0.30839079999999996
+Shift,Epsilon-greedy,10000,No E-Mail,0.17651
+Shift,Epsilon-greedy,10000,Mens E-Mail,0.5363087999999999
+Shift,Epsilon-greedy,10000,Womens E-Mail,0.28718119999999997
+Shift,UCB,10000,No E-Mail,0.113022
+Shift,UCB,10000,Mens E-Mail,0.4902792
+Shift,UCB,10000,Womens E-Mail,0.39669879999999996
+Shift,Thompson sampling,10000,No E-Mail,0.108928
+Shift,Thompson sampling,10000,Mens E-Mail,0.5492703999999999
+Shift,Thompson sampling,10000,Womens E-Mail,0.3418016
